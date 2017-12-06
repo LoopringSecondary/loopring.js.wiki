@@ -1,2 +1,0 @@
-- [订单结构和数字签名](zh-orders-and-signatures)
-- [如何使用loopring.js代码库](zh-how-to-use-loopring.js)
