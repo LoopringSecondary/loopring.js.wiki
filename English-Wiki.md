@@ -1,2 +1,0 @@
-- [Order structure and digital signatures](en-orders-and-signatures)
-- [How to install and use loopring.js](en-how-to-use-loopring.js)
